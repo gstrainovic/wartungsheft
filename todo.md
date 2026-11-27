@@ -1,5 +1,10 @@
 # todo.md
 
+- [ ] **Frage 1321: Zweiter Klon `~/projects/auto-service` (Windows-PC) aufräumen?** Er zeigt auf dasselbe Repo und
+      denselben Commit wie `~/projects/wartungsheft`. Nur dort liegen die ignorierten Dateien `deploy/billing.mjs` und
+      `deploy/reminders.mjs` sowie eine eigene `.env`. Empfehlung a): löschen, nachdem geprüft ist, dass diese Dateien
+      hier oder auf dem Server vorhanden sind; b) behalten.
+
 - [ ] **Beim nächsten Deploy Service-Worker-Update prüfen:** Der Fix (registerSW lädt neu, Update-Prüfung beim
       Zurückkehren) ist seit 11.10. live. In einem Browser mit installiertem Stand prüfen, dass schon die erste
       Navigation nach dem Deploy den neuen Stand zeigt.
