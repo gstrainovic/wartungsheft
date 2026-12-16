@@ -29,11 +29,9 @@ Stolperstellen behoben sind; sonst kosten Klicks Geld, die an der App scheitern.
 ## Jetzt: produktiv gehen
 
 ### Vom Nutzer
-- [ ] Auslöser für den nächsten Punkt ist die erste Anmeldung (Mail «Wartungsheft: neue Anmeldung» an
-      info@wartungsheft.ch, täglich 07:00 UTC)
-- [ ] Geschäftskonto mit QR-IBAN und camt.054 eröffnen: `../business/geschaeftskonten-vergleich.md`. Bis dahin stellt
-      der Proxy QR-Rechnungen auf Gorans Swissquote-IBAN (SCOR-Referenz); danach `INVOICE_IBAN` in der `.env` des
-      AI-Proxys auf der Instanz tauschen, nicht ins Repo. Beide Konten gehören Goran, Kunden brauchen keinen Hinweis.
+- [ ] Geschäftskonto mit QR-IBAN und camt.054 eröffnet Goran erst, wenn die Menge der Rechnungen es verlangt; bis
+      dahin keine Erinnerung (`../business/geschaeftskonten-vergleich.md`). So lange stellt der Proxy QR-Rechnungen
+      auf Gorans Swissquote-IBAN (SCOR-Referenz); danach `INVOICE_IBAN` in der `.env` des AI-Proxys auf der Instanz tauschen, nicht ins Repo. Beide Konten gehören Goran, Kunden brauchen keinen Hinweis.
 
 ### Von Claude
 - [ ] Sobald das Geschäftskonto camt.054 liefert: Zahlungseingänge regelmässig mit `billing.mjs camt <datei.xml>`
