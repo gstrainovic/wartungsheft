@@ -28,14 +28,7 @@ Stolperstellen behoben sind; sonst kosten Klicks Geld, die an der App scheitern.
 
 ## Jetzt: produktiv gehen
 
-### Vom Nutzer
-- [ ] Geschäftskonto mit QR-IBAN und camt.054 eröffnet Goran erst, wenn die Menge der Rechnungen es verlangt; bis
-      dahin keine Erinnerung (`../business/geschaeftskonten-vergleich.md`). So lange stellt der Proxy QR-Rechnungen
-      auf Gorans Swissquote-IBAN (SCOR-Referenz); danach `INVOICE_IBAN` in der `.env` des AI-Proxys auf der Instanz tauschen, nicht ins Repo. Beide Konten gehören Goran, Kunden brauchen keinen Hinweis.
-
 ### Von Claude
-- [ ] Sobald das Geschäftskonto camt.054 liefert: Zahlungseingänge regelmässig mit `billing.mjs camt <datei.xml>`
-      buchen (Abruf der Datei und Platz im Tagescheck festlegen)
 - [ ] Fahrzeuggrenze wirklich sperren, sobald ein Zahlungsweg existiert: `vehicleLimit` meldet heute nur, solange
       `VITE_BILLING_ENABLED=true` gesetzt ist; ohne Kaufweg wäre eine Sperre bloss ein Ärgernis
 

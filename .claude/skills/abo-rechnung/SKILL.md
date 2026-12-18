@@ -67,8 +67,12 @@ description: >
   Startseite. Nur online.
 
 ## Bank und Zahlungseingänge: PostFinance
-Geschäftskonto ist PostFinance. Auswahl, Marktvergleich und die technische Prüfung stehen in
-`../business/geschaeftskonten-vergleich.md`, die Feldbelegung von camt.054 dort im Abschnitt «camt.054: Felder für den
+Das Geschäftskonto bei PostFinance (QR-IBAN, camt.054) eröffnet Goran erst bei Bedarf: nicht daran erinnern, nicht in
+eine todo.md aufnehmen. Bis dahin stellt der Proxy QR-Rechnungen auf Gorans Swissquote-IBAN (SCOR-Referenz). Gibt es
+das Konto, `INVOICE_IBAN` in der `.env` des AI-Proxys auf der Instanz tauschen (nicht ins Repo) und die
+Zahlungseingänge regelmässig mit `billing.mjs camt <datei.xml>` buchen; Kunden brauchen keinen Hinweis.
+
+Auswahl, Marktvergleich und die technische Prüfung stehen in `../business/geschaeftskonten-vergleich.md`, die Feldbelegung von camt.054 dort im Abschnitt «camt.054: Felder für den
 eigenen Zahlungsabgleich». Bankdokument als Kopie in `../business/sgkb-cash-management-handbuch.pdf`.
 
 - **Zahlungsabgleich über die Referenz**: Die Jahresrechnungen tragen eine QR- oder SCOR-Referenz aus
